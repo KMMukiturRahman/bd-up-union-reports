@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>অ্যাডমিন</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap" id="main">
+
+<h1 style="margin-top:1.5rem">অর্ডার অনুমোদন ও সিস্টেম</h1>
+<div id="panel">
+  <p><button class="btn alt s" id="rf">রিফ্রেশ</button> <button class="btn alt s" id="st">সিস্টেম পরীক্ষা</button></p>
+  <div id="stmsg"></div>
+  <div class="note">অনুমোদনের আগে বিকাশ/নগদের অ্যাপ বা SMS-এ মিলিয়ে নিন: <b>TrxID</b> আছে কি না, <b>১০০ টাকা</b> এসেছে কি না, আর <b>প্রেরকের নম্বর</b> অর্ডারের মোবাইল নম্বরের সাথে মেলে কি না।</div>
+  <h2>অপেক্ষমাণ <span id="pc"></span></h2><div class="tw"><table class="adm" id="pend"></table></div>
+  <h2 style="margin-top:1.5rem">সাম্প্রতিক সিদ্ধান্ত</h2><div class="tw"><table class="adm" id="done"></table></div>
+  <div class="card"><h2>হাতে অনুমোদিত লিংক তৈরি (টেস্ট / নগদ টাকা)</h2>
+    <div class="row c3"><label class="field"><span>ইউনিয়ন আইডি (u.html?id=… থেকে)</span><input id="gid" maxlength="8"></label>
+    <label class="field"><span>মোবাইল নম্বর (জলছাপের জন্য)</span><input id="gph"></label><label class="field"><span>&nbsp;</span><button class="btn" id="gg">লিংক বানান</button></label></div><div id="gmsg"></div></div>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/common.js"></script>
+<script src="/assets/viz.js"></script>
+<script src="/assets/map.js"></script>
+<script src="/assets/admin.js"></script>
+</body>
+</html>

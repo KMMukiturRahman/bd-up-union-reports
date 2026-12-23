@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ইউনিয়নের ভোটের ধরন — ইউপি নির্বাচন ১ম ধাপ</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap" id="main">
+
+<div class="hero"><div class="k">ইউনিয়ন পরিষদ নির্বাচন ২০২৭ · ১ম ধাপ</div>
+  <h1>আপনার ইউনিয়নে ২০২৬-এ কোন দল কোথায় শক্ত ছিল</h1>
+  <p><b>ভূমিকা:</b> ২০২৭ সালের ২১ জানুয়ারি ইউনিয়ন পরিষদ নির্বাচনের ১ম ধাপে ভোট। ইউপি নির্বাচন দলীয় প্রতীক ছাড়া হয়, তাই এখানে কোনো প্রার্থীর দল বা জয়-পরাজয়ের পূর্বাভাস নেই। এই অংশে দেখানো হয়েছে ২০২৬ সালের জাতীয় সংসদ নির্বাচনে এই ইউনিয়নগুলোর ভোটকেন্দ্রে কোন দল কত ভোট পেয়েছিল — কোথায় কোন দল শক্ত, কোথায় ব্যবধান কম, কোন কেন্দ্রে ভোট কেমন পড়েছিল।</p>
+  <p>প্রতিটি ইউনিয়নের পাতায় আছে মানচিত্রে অবস্থান, দলভিত্তিক ভোটের সারাংশ ও কেন্দ্রভিত্তিক বিশ্লেষণ।</p></div>
+<div class="stats" id="stats"></div>
+<div class="card"><div class="sm muted" style="margin-bottom:.4rem">জাতীয় নির্বাচনে ইউনিয়নে মোট ভোটে এগিয়ে ছিল:</div><div class="pills" id="wins"></div></div>
+<section class="sec"><h2>ইউনিয়ন খুঁজুন</h2>
+  <div class="card">
+    <div class="row c4">
+      <label class="field"><span>নাম লিখে খুঁজুন</span><input id="fq" type="search" placeholder="যেমন: পাঁচুপুর" autocomplete="off"></label>
+      <label class="field"><span>জেলা</span><select id="fd"><option value="">সব জেলা</option></select></label>
+      <label class="field"><span>উপজেলা</span><select id="fu" disabled><option value="">সব উপজেলা</option></select></label>
+      <label class="field"><span>এগিয়ে ছিল</span><select id="fw"><option value="">সব দল</option></select></label>
+    </div>
+    <div class="row c4"><label class="field"><span>সাজান</span><select id="fs">
+      <option value="geo">জেলা অনুযায়ী</option><option value="close">ব্যবধান কম আগে</option><option value="far">ব্যবধান বেশি আগে</option><option value="cc">ঘনিষ্ঠ কেন্দ্র বেশি আগে</option><option value="voters">ভোটার বেশি আগে</option></select></label></div>
+    <div class="sm muted" id="cnt"></div>
+  </div>
+  <div class="tw"><table><thead><tr><th class="l">ইউনিয়ন</th><th class="l">উপজেলা</th><th class="l">জেলা</th><th class="l">এগিয়ে</th><th>ব্যবধান (পয়েন্ট)</th><th>ঘনিষ্ঠ কেন্দ্র</th><th>কেন্দ্র</th><th>ভোটার</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <p style="text-align:center"><button class="btn alt" id="more" hidden>আরও দেখান</button></p>
+</section>
+<p class="xs muted">চট্টগ্রামের সীতাকুণ্ড উপজেলার ১ম ধাপের ৯টি ইউনিয়নের কেন্দ্রভিত্তিক ডেটা এখনো যোগ হয়নি, তাই সেগুলো তালিকায় নেই। 'ব্যবধান' = ইউনিয়নের মোট বৈধ ভোটে প্রথম ও দ্বিতীয় দলের হারের পার্থক্য; 'ঘনিষ্ঠ কেন্দ্র' = যেখানে ব্যবধান ৫ পয়েন্টের কম।</p>
+</main>
+<div id="ftr"></div>
+<script src="/assets/common.js"></script>
+<script src="/assets/viz.js"></script>
+<script src="/assets/map.js"></script>
+<script src="/assets/index.js"></script>
+</body>
+</html>
